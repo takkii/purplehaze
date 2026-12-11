@@ -9,13 +9,13 @@
     "jquery": "^4.1.0",
     "jquery-ujs": "^1.2.3",
     "pygments-rouge-css": "^0.1.0",
-    "sass": "^1.108.2"
+    "sass": "^1.109.0"
   },
   "scripts": {
     "build": "esbuild app/assets/javascript/application.js --bundle --sourcemap --outdir=app/assets/builds",
     "build:css": "sass ./app/assets/stylesheets/application.sass.scss ./app/assets/builds/application.css --load-path=node_modules --silence-deprecation=import --quiet-deps"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11"
+    "@types/node": "^26.6.12"
   }
 }
