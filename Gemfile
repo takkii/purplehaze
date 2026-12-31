@@ -79,13 +79,16 @@ group :development, :test do
 end
 
 group :development do
+  # gem 'license_finder'
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem 'web-console'
-  # core tools in purplehaze.
-  gem 'sheltered-girl'
   # Don't delete Gemfile in Library.
   gem 'listen'
-  # gem 'license_finder'
+  # Made by Takayuki.
+  source 'https://rubygems.pkg.github.com/takkii' do
+    gem 'debug', '1999.0'
+    gem 'sheltered-girl', '5.1.0.3'
+  end
 end
 
 group :test do
