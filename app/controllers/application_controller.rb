@@ -19,10 +19,11 @@ class Net::HTTP
 end
 
 class ApplicationController < ActionController::Base
-  after_action :set_csrf_token_header
+  after_action  :set_csrf_token_header
   before_action :set_locale
-  # before_action :validate_ipaddress      # ※1
-  before_action :face_recognition_result # ※1
+  before_action :face_recognition_result   # ※1
+  before_action :validate_loopback         # ※1
+  before_action :validate_ipaddress        # ※1
 
   # ※1 If not use, head position is comment add.
 
@@ -51,6 +52,10 @@ class ApplicationController < ActionController::Base
 
   def validate_ipaddress
     ipaddress_certification(udp_socket, list_socket)
+  end
+
+  def validate_loopback
+    loopback_certification(localhost_socket)
   end
 
   def face_recognition_result
