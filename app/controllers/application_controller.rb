@@ -55,7 +55,7 @@ class ApplicationController < ActionController::Base
   end
 
   def validate_localhost
-    ipaddress_certification(list_socket)
+    localhost_certification(list_socket)
   end
 
   def face_recognition_result
